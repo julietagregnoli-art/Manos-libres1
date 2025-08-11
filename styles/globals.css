@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Brand tweaks */
+:root {
+  --brand-emerald: #059669;
+  --brand-lime: #84cc16;
+}
+
+html, body, #__next { height: 100%; }
+body { @apply bg-white text-zinc-900; }
